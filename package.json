@@ -1,7 +1,7 @@
 {
   "name": "korean-x-profile",
-  "version": "1.0.2",
-  "description": "X(구 트위터) 공개 프로필과 게시물 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for public X (formerly Twitter) profile and post data.",
+  "version": "1.0.3",
+  "description": "X(구 트위터) 공개 프로필과 게시물 정보를 조회하는 Node.js 라이브러리(비공식) | Unofficial client for public X (formerly Twitter) profile and post data. | getXProfile(), getXPost() | APICK REST API client",
   "keywords": [
     "korean",
     "korea",
